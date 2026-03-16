@@ -1,0 +1,11 @@
+# Generated plot outputs
+*.png
+
+# Claude internal
+.claude/
+
+# Julia artifacts
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+Manifest.toml
